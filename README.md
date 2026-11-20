@@ -32,17 +32,20 @@ A read-only installation may remove `agent.write` before its first connection. C
 
 ## Verified production baseline
 
-The package targets the production Chronotek Agent deployment built from commit `9fe457382232f94dcdcd4f0315feaf82db195d62`:
+The package targets the production Chronotek Agent deployment built from commit `5db46d80720f85a851ba88c6afd317ee26b0bc39`:
 
-- Artifact `2026.11.19.1`
+- Artifact `2026.11.20.5`
 - MCP contract `9.1.0`
 - Capability catalog `2026-11-19.1`
-- Administrator guide `2.2.0`
+- Supervisor guide `3.2.0`
+- Administrator guide `2.3.0`
 - 55 public tools and 87 capability branches for a fully enabled administrator
 
 Grok discovers the live schemas after connection. The service's live tool descriptions and guidance are authoritative if this README becomes stale.
 
 The current release includes targeted directional trip-settings tools. `get_trip_settings` reads one exact route. `manage_trip_settings` can update that route's defaults or refresh its stored Google estimate after the human explicitly approves the exact action. These operations never change historical trips or timecards, never authorize bulk refreshes, and are separate from choosing actual paid time or GPS-derived mileage during timecard review.
+
+Route-default suggestions belong only in active travel work, never routine check-ins, and require at least three trips on the same directional route. With three to five trips, treat the evidence as a first read that becomes firmer with more trips. There is no mileage padding. A refresh overwrites the stored estimate; there is no read-only live or preview estimate tool. An occasional route tune-up uses a small, agreed number of typical-time samples, each separately approved and read back, followed by a separately approved defaults update.
 
 ## Safety and approvals
 
