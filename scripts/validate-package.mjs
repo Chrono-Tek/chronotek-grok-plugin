@@ -65,6 +65,17 @@ const inspectKeys = (value, location = "mcp") => {
 inspectKeys(mcp);
 
 const inventory = certification.agent.inventory;
+const clientCertification = certification.validation.grokBuildClientCertification;
+assert.equal(clientCertification.status, "passed", "Exact-package Grok Build certification must pass");
+assert.equal(clientCertification.installedVersion, plugin.version, "Installed and packaged versions differ");
+assert.equal(clientCertification.writesPerformed, false, "Certification must not perform production writes");
+assert.ok(clientCertification.authenticatedProfile.effectiveTools > 0, "Effective tool inventory is missing");
+assert.ok(clientCertification.authenticatedProfile.effectiveCapabilities > 0, "Effective capability inventory is missing");
+assert.deepEqual(
+  clientCertification.representativeReadCalls,
+  ["get_connection_profile", "get_agent_context"],
+  "Unexpected representative certification calls"
+);
 const requiredReadmeValues = [
   `Package ${certification.package.version}`,
   `MCP ${certification.agent.mcpVersion}`,

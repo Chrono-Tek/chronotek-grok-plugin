@@ -46,7 +46,7 @@ Package 1.0.1 is aligned with the production Chronotek Agent deployment built fr
 - Administrator guide `2.3.0`
 - 55 tools (34 read and 21 write), 87 capability branches, and 138 definitions for a fully enabled region administrator
 
-The production Token Service is healthy at artifact `2026.11.30.2`, built from `main` commit `842fcc9fce2219ca1dfb87bf1a82fb550047f4d2`. Production accepts the approved Grok Build callback and rejects a mismatched port. See [certification.json](certification.json) for the machine-readable evidence and the remaining exact-package client test status.
+The production Token Service is healthy at artifact `2026.11.30.2`, built from `main` commit `842fcc9fce2219ca1dfb87bf1a82fb550047f4d2`. Production accepts the approved Grok Build callback and rejects a mismatched port. Exact-package certification in Grok Build 1.0.70 verified MCP discovery and representative read-only calls for a supervisor profile with 33 effective tools and 48 capabilities. Role-scoped inventories are expected to be smaller than the fully enabled region-administrator baseline. See [certification.json](certification.json) for the machine-readable evidence.
 
 Grok discovers the live schemas after connection. The service's live tool descriptions and guidance are authoritative if this README becomes stale.
 

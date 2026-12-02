@@ -54,8 +54,23 @@
     },
     "packageValidation": "passed",
     "grokBuildClientCertification": {
-      "status": "pending",
-      "reason": "The exact 1.0.1 package has not yet been installed and authenticated in Grok Build."
+      "status": "passed",
+      "clientVersion": "1.0.70",
+      "installedVersion": "1.0.1",
+      "mcpProtocolVersion": "2026-07-28",
+      "authenticatedProfile": {
+        "role": "supervisor",
+        "company": "Chronotek",
+        "region": "Nationwide",
+        "accessBoundary": "viewing_region_only",
+        "effectiveTools": 33,
+        "effectiveCapabilities": 48
+      },
+      "representativeReadCalls": [
+        "get_connection_profile",
+        "get_agent_context"
+      ],
+      "writesPerformed": false
     },
     "productionWrites": "not performed"
   }
