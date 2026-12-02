@@ -1,6 +1,6 @@
 {
   "name": "chronotek-pro-agent",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Grok Build to Chronotek Pro for authorized workforce operations, including time and attendance, schedules, coverage, exceptions, and approval-gated actions.",
   "author": {
     "name": "The Chrono-Tek Company, Inc.",

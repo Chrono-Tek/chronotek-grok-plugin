@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "evidenceRecordedAt": "2026-12-02",
+  "package": {
+    "name": "chronotek-pro-agent",
+    "version": "1.0.1"
+  },
+  "agent": {
+    "repository": "Chronotek.Services.Agent",
+    "branch": "main",
+    "commit": "6737418d394e4dc84eab4caac862bd2d329e60c2",
+    "artifact": "2026.11.22.1",
+    "health": "Healthy",
+    "mcpVersion": "9.1.0",
+    "capabilityCatalogVersion": "2026-11-19.1",
+    "semanticCatalogVersion": "7.1.0",
+    "supervisorGuideVersion": "3.2.0",
+    "administratorGuideVersion": "2.3.0",
+    "inventory": {
+      "tools": 55,
+      "readTools": 34,
+      "writeTools": 21,
+      "capabilityBranches": 87,
+      "definitions": 138,
+      "profile": "fully enabled region administrator"
+    }
+  },
+  "tokenService": {
+    "repository": "Chronotek.Services.TokenService",
+    "branch": "main",
+    "commit": "842fcc9fce2219ca1dfb87bf1a82fb550047f4d2",
+    "artifact": "2026.11.30.2",
+    "health": "Healthy"
+  },
+  "oauth": {
+    "resource": "https://admin.mychronotek.com/mcp",
+    "authorizationServer": "https://auth.mychronotek.com/",
+    "clientId": "chronotek-grok-build",
+    "callback": "http://127.0.0.1:8788/callback",
+    "callbackPort": 8788,
+    "scopes": [
+      "agent.read",
+      "agent.write",
+      "offline_access"
+    ]
+  },
+  "validation": {
+    "sourceRevisionVerified": true,
+    "productionArtifactVerified": true,
+    "oauthDiscovery": "passed",
+    "oauthCallbackPolicy": {
+      "approvedCallback": "accepted",
+      "wrongPort": "rejected"
+    },
+    "packageValidation": "passed",
+    "grokBuildClientCertification": {
+      "status": "pending",
+      "reason": "The exact 1.0.1 package has not yet been installed and authenticated in Grok Build."
+    },
+    "productionWrites": "not performed"
+  }
+}

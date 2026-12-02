@@ -4,6 +4,8 @@ Connect Grok Build to Chronotek Pro's hosted MCP service for authorized workforc
 
 This repository contains a static connector package. The Chronotek service, business data, and server source are not included.
 
+Package 1.0.1 is the dedicated Grok Build catalog package. Cursor's coding product has been renamed Grok Build, but this package continues to use Grok Build's native plugin manifest and OAuth callback. It is separate from the Chronotek Grok Bot template and from the independently submitted Cursor Marketplace package.
+
 ## Requirements
 
 - An eligible Chronotek Pro account with Agent access.
@@ -28,18 +30,23 @@ The connector uses:
 - Callback: `http://127.0.0.1:8788/callback`
 - Scopes: `agent.read`, `agent.write`, and `offline_access`
 
+Do not substitute the Cursor client ID or callback. The Grok Build native client uses port 8788; `chronotek-cursor` is a separate registration with different approved callbacks.
+
 A read-only installation may remove `agent.write` before its first connection. Chronotek still limits every operation by the authenticated company, viewing region, role, live permissions, feature eligibility, target state, and granted consent.
 
 ## Verified production baseline
 
-The package targets the production Chronotek Agent deployment built from commit `5db46d80720f85a851ba88c6afd317ee26b0bc39`:
+Package 1.0.1 is aligned with the production Chronotek Agent deployment built from `main` commit `6737418d394e4dc84eab4caac862bd2d329e60c2`:
 
-- Artifact `2026.11.20.5`
-- MCP contract `9.1.0`
+- Artifact `2026.11.22.1`
+- MCP 9.1.0 contract
 - Capability catalog `2026-11-19.1`
+- Semantic catalog `7.1.0`
 - Supervisor guide `3.2.0`
 - Administrator guide `2.3.0`
-- 55 public tools and 87 capability branches for a fully enabled administrator
+- 55 tools (34 read and 21 write), 87 capability branches, and 138 definitions for a fully enabled region administrator
+
+The production Token Service is healthy at artifact `2026.11.30.2`, built from `main` commit `842fcc9fce2219ca1dfb87bf1a82fb550047f4d2`. Production accepts the approved Grok Build callback and rejects a mismatched port. See [certification.json](certification.json) for the machine-readable evidence and the remaining exact-package client test status.
 
 Grok discovers the live schemas after connection. The service's live tool descriptions and guidance are authoritative if this README becomes stale.
 
